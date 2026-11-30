@@ -38,17 +38,34 @@
     <div class="display">
 
         <div class="option-panel">
-            <input type="color" name="" id="color-select" value="#000000">
-            <button class="color-mode">Color Mode</button>
-            <button class="rainbow-mode">Rainbow Mode</button>
+            <div class="current-color">
+                <p>Current Color</p>
+                <input type="color" name="" id="color-select" value="#000000">
+            </div>
+
+            <div class="mode">
+
+                <p>Mode</p>
+                <button class="color-mode">Color Mode</button>
+                <button class="rainbow-mode">Rainbow Mode</button>
+            </div>
+
             <div class="range-slider">
-                <input type="range" name="" id="range-select" min="0" max="100" value="16">
+
+                <p>Grid Size</p>
+                <div class="range">
+                    <input type="range" name="" id="range-select" min="0" max="100" value="16">
+                    <div>1 X 1</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button>Clear Grid</button>
+                <button>Download</button>
             </div>
         </div>
 
-
         <div class="grid">
-
         </div>
 
     </div>
