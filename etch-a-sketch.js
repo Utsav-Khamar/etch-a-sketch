@@ -1,11 +1,11 @@
-let grid = document.querySelector('.grid');
-let color_picker = document.querySelector('#color-select');
-let range_picker = document.querySelector('#range-select');
-let range_number = document.querySelector('.range-display')
-let color_btn = document.querySelector('.color-mode');
-let rainbow_btn = document.querySelector('.rainbow-mode');
-let clear_btn = document.querySelector('.clear-btn');
-let save_btn = document.querySelector('.save-btn');
+const grid = document.querySelector('.grid');
+const color_picker = document.querySelector('#color-select');
+const range_picker = document.querySelector('#range-select');
+const range_number = document.querySelector('.range-display')
+const color_btn = document.querySelector('.color-mode');
+const rainbow_btn = document.querySelector('.rainbow-mode');
+const clear_btn = document.querySelector('.clear-btn');
+const save_btn = document.querySelector('.save-btn');
 
 // default selection of black color & color-mode option
 color_btn.classList.add("on-click");
