@@ -4,6 +4,9 @@ let range_picker = document.querySelector('#range-select');
 let range_number = document.querySelector('.range-display')
 let color_btn = document.querySelector('.color-mode');
 let rainbow_btn = document.querySelector('.rainbow-mode');
+let clear_btn = document.querySelector('.clear-btn');
+let save_btn = document.querySelector('.save-btn');
+
 // default selection of black color & color-mode option
 color_btn.classList.add("on-click");
 
@@ -12,18 +15,16 @@ color_picker.addEventListener('input', (e) => {
     default_color = color_picker.value;
 })
 
+let number = +range_picker.value;
+range_picker.addEventListener('input', (e) => {
+    number = +e.target.value;
+    range_number.textContent = `${number} X ${number}`;
+    updateGrid(number);
+});
 
-range_picker.addEventListener('input', updateGrid);
+function updateGrid(gridSize) {
 
-function updateGrid(e) {
-    let gridSize;
-    if (e) {
-        gridSize = e.target.value;
-        range_number.textContent = `${e.target.value} X ${e.target.value}`;
-    }
-    else {
-        gridSize = 16;
-    }
+    //Reset the grid to blank canvas to set it up again
     grid.textContent = '';
 
     for (let row = 0; row < gridSize; row++) {
@@ -87,4 +88,4 @@ rainbow_btn.addEventListener('click', () => {
     color_btn.classList.remove('on-click');
     rainbow_btn.classList.add('on-click');
 })
-updateGrid();
+updateGrid(number);
