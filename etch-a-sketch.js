@@ -50,7 +50,7 @@ let lastBlock = null;
 grid.addEventListener('pointerdown', (e) => {
     lastBlock = document.elementFromPoint(e.clientX, e.clientY);
     mouseDown = true;
-    mouseMove(lastBlock);
+    paintBlock(lastBlock);
 })
 
 grid.addEventListener('pointermove', (e) => {
@@ -58,7 +58,7 @@ grid.addEventListener('pointermove', (e) => {
         let currentBlock = document.elementFromPoint(e.clientX, e.clientY);
         if (currentBlock !== lastBlock) {
             lastBlock = currentBlock;;
-            mouseMove(currentBlock);
+            paintBlock(currentBlock);
         }
     }
 });
@@ -67,20 +67,21 @@ document.addEventListener('pointerup', () => {
     mouseDown = false;
 })
 
-function mouseMove(block) {
+function paintBlock(block) {
 
     if (block && block.classList.contains('col')) {
+
+        let color = null;
         if (color_btn.classList.contains("on-click")) {
-            block.style.backgroundColor = default_color;
-            block.style.borderRight = `1px solid ${default_color}`;
-            block.style.borderBottom = `1px solid ${default_color}`
+            color = default_color;
         }
         else {
-            let color = `rgb(${random(255)},${random(255)},${random(255)})`;
-            block.style.backgroundColor = color;
-            block.style.borderRight = `1px solid ${color}`;
-            block.style.borderBottom = `1px solid ${color}`;
+            color = `rgb(${random(255)},${random(255)},${random(255)})`;
         }
+
+        block.style.backgroundColor = color;
+        block.style.borderRight = `1px solid ${color}`;
+        block.style.borderBottom = `1px solid ${color}`;
     }
 }
 
