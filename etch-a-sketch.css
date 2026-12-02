@@ -210,6 +210,13 @@ button {
     align-items: center;
     justify-content: center;
     gap: min(1svh, 1svw);
+
+    transition: transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+button:hover {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .btn-img {
