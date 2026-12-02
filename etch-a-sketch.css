@@ -90,8 +90,8 @@ body {
     justify-content: center;
     align-items: center;
 
-    gap: 2svh;
-    padding: 2svh;
+    gap: 2svw;
+    padding: 2svw;
 
     container-type: size;
 }
@@ -238,8 +238,15 @@ button {
     color: black;
 }
 
+.grid-cover {
+    padding: 2svh;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 25px;
+}
+
 .grid {
-    width: min(100cqh, (100cqw - 2svw) * 0.75);
+    width: min((100cqh - 4svh), ((100cqw - 2svw) * 0.75) - 4svh);
     aspect-ratio: 1 / 1;
 
     display: flex;
@@ -247,7 +254,7 @@ button {
 
     border: 1px solid #cccccc !important;
     background-color: white;
-    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
 }
 
 .row {
@@ -334,7 +341,7 @@ footer p {
     }
 
     .grid {
-        width: min(100cqw, (100cqh - 2svh) * 0.75);
+        width: min((100cqw - 4svh), ((100cqh - 2svh) * 0.75) - 4svh);
     }
 
     .actions {
