@@ -16,29 +16,26 @@
         rel="stylesheet">
 
     <!-- Script to convert element to image -->
-    <script src="http://html2canvas.hertzen.com/dist/html2canvas.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer>
+    </script>
     <script src="./etch-a-sketch.js" defer></script>
 </head>
 
 <body>
-
     <header class="heading">
-
         <img class="side-image left" src="./assets/star1.png" alt="">
         <div class="text">
             <h1>Etch A Sketch</h1>
             <img class="stroke" src="./assets/Lavender-Brushstroke-Underline.png" alt="">
-
         </div>
         <img class="side-image right" src="./assets/star2.png" alt="">
-
     </header>
+
     <div class="sub-heading">
         <p>Draw freely using different colors and grid sizes.</p>
     </div>
 
     <div class="display">
-
         <div class="option-panel">
             <div class="current-color">
                 <p>Current Color</p>
@@ -46,7 +43,6 @@
             </div>
 
             <div class="mode">
-
                 <p>Mode</p>
                 <button class="color-mode">
                     <img src="./assets/image.png" alt="rainbow icon" class="btn-img">
@@ -60,7 +56,6 @@
             </div>
 
             <div class="range-slider">
-
                 <p>Grid Size</p>
                 <div class="range">
                     <input type="range" name="" id="range-select" min="1" max="32" value="16">
@@ -84,13 +79,12 @@
             <div class="grid">
             </div>
         </div>
-
-
     </div>
 
     <footer>
         <p>Made with ❤️ by <a href="https://github.com/Utsav-Khamar">Utsav</a>, all thanks to <a
-                href="https://www.theodinproject.com/"><span>The Odin Project</span></a>.</p>
+                href="https://www.theodinproject.com/"><span>The Odin Project</span></a>.
+        </p>
     </footer>
 </body>
 
