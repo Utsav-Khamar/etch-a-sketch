@@ -22,7 +22,8 @@ body {
 
 .heading {
     width: 80%;
-    max-width: 568px;
+    /* max-width: 568px; */
+    max-width: max(568px, 33svw);
     margin-inline: auto;
     display: flex;
     align-items: flex-end;
@@ -61,15 +62,17 @@ body {
 }
 
 .sub-heading {
-    width: 80%;
-    max-width: 568px;
+    /* width: 80%; */
+    width: 100%;
+    /* max-width: 568px; */
+    max-width: max(568px, 33svw);
     margin-inline: auto;
     container-type: inline-size;
 }
 
 .sub-heading p {
     text-align: center;
-    margin-top: 1%;
+    /* margin-top: 1%; */
 
     font-family: "Fredoka", sans-serif;
     font-optical-sizing: auto;
@@ -83,7 +86,8 @@ body {
 .display {
     flex: 1;
     min-height: 0%;
-    max-width: 1300px;
+    /* max-width: 1300px; */
+    max-width: max(1300px, 76svw);
     width: 100%;
 
     display: flex;
