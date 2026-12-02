@@ -22,6 +22,10 @@ range_picker.addEventListener('input', (e) => {
     updateGrid(number);
 });
 
+clear_btn.addEventListener('click', () => {
+    updateGrid(number);
+})
+
 function updateGrid(gridSize) {
 
     //Reset the grid to blank canvas to set it up again
