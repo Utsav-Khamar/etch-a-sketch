@@ -1,9 +1,9 @@
 let grid = document.querySelector('.grid');
 let color_picker = document.querySelector('#color-select');
 let range_picker = document.querySelector('#range-select');
+let range_number = document.querySelector('.range-display')
 let color_btn = document.querySelector('.color-mode');
 let rainbow_btn = document.querySelector('.rainbow-mode');
-
 // default selection of black color & color-mode option
 color_btn.classList.add("on-click");
 
@@ -19,6 +19,7 @@ function updateGrid(e) {
     let gridSize;
     if (e) {
         gridSize = e.target.value;
+        range_number.textContent = `${e.target.value} X ${e.target.value}`;
     }
     else {
         gridSize = 16;
