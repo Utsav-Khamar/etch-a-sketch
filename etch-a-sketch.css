@@ -52,7 +52,6 @@ body {
     font-family: "Nunito", sans-serif;
     font-size: 14cqw;
     font-weight: 900;
-
 }
 
 .stroke {
@@ -66,7 +65,6 @@ body {
     max-width: 568px;
     margin-inline: auto;
     container-type: inline-size;
-
 }
 
 .sub-heading p {
@@ -167,24 +165,32 @@ body {
 }
 
 .range-slider {
-    flex: 1;
+    flex: 2;
     display: flex;
     flex-direction: column;
 }
 
 .range {
+    flex: 1;
+    width: 80%;
     align-self: center;
-    justify-content: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
 }
 
-.range>* {
-    text-align: center;
+.range-display {
+    /* width: 60%; */
+    padding: 1svh 3svh;
+    border-radius: 2svh;
+    border: 1px solid #9266da49;
 }
 
 .mode {
     display: flex;
     flex-direction: column;
-
 }
 
 .mode>div {
@@ -193,33 +199,43 @@ body {
 }
 
 button {
-    background-color: white;
-    border: 1px solid gray;
+    background-color: #9266da;
+    border: none;
     width: 100%;
     border-radius: 12px;
-
+    color: white;
     flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: min(1svh, 1svw);
+}
+
+.btn-img {
+    min-width: 0%;
+    height: auto;
+    aspect-ratio: 1;
+    width: 1.8svh;
 }
 
 .actions {
     width: 100%;
 
     display: flex;
-    flex-direction: column;
+    /* flex-direction: row; */
 }
 
 .actions>* {
     width: 100%;
-    background-color: white;
     flex: 1;
     margin: 0%;
 }
 
 .on-click {
-    background-color: black;
-    border: none;
-    color: white;
-
+    background-color: white;
+    border: 1px solid #9266da;
+    color: black;
 }
 
 .grid {
@@ -252,17 +268,6 @@ button {
 
 .col:last-child {
     border-right: none !important;
-}
-
-/* .col:hover {
-    background-color: aqua;
-} */
-
-
-input {
-    /* appearance: none;
-    background: none; */
-    cursor: pointer;
 }
 
 footer {
@@ -314,6 +319,10 @@ footer p {
         display: flex;
     }
 
+    .range {
+        width: 100%;
+    }
+
     input {
         width: 100%;
         height: 100%;
@@ -331,4 +340,53 @@ footer p {
     .actions {
         flex-direction: row;
     }
+}
+
+/* 1. Reset base input styles */
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* 2. Style the Track (the bar) */
+/* Chrome, Safari, Edge, Opera */
+input[type="range"]::-webkit-slider-runnable-track {
+    height: 8px;
+    background: white;
+    border-radius: 4px;
+}
+
+/* Firefox */
+input[type="range"]::-moz-range-track {
+    height: 8px;
+    background: white;
+    border-radius: 4px;
+}
+
+/* 3. Style the Thumb (the draggable handle) */
+/* Chrome, Safari, Edge, Opera */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: #9266da;
+    border: none;
+    /* Center thumb vertically on the track */
+    margin-top: -6px;
+    /* (track height / 2) - (thumb height / 2) */
+}
+
+/* Firefox */
+input[type="range"]::-moz-range-thumb {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: #9266da;
+    border: none;
+    /* Firefox adds a default border */
 }
