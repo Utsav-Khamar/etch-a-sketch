@@ -277,23 +277,6 @@ button {
     border-right: none !important;
 }
 
-footer {
-    background-color: whitesmoke;
-    height: 5vh;
-}
-
-footer {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-footer p {
-    font-family: monospace;
-    font-size: 2vh;
-    font-weight: 900;
-}
-
 @media (max-width: 1100px) {
     .display {
         flex-direction: column;
