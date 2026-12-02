@@ -93,3 +93,16 @@ rainbow_btn.addEventListener('click', () => {
     rainbow_btn.classList.add('on-click');
 })
 updateGrid(number);
+
+save_btn.addEventListener("click", () => {
+    html2canvas(grid).then((canvas) => {
+        // Convert the canvas to a base64 PNG URL
+        const imageURL = canvas.toDataURL("image/png");
+
+        // Create a temporary link to trigger the download
+        const link = document.createElement("a");
+        link.href = imageURL;
+        link.download = "drawing.png";
+        link.click();
+    });
+});
