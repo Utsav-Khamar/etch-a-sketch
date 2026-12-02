@@ -45,15 +45,21 @@ function updateGrid(gridSize) {
 }
 
 let mouseDown = false;
+let lastBlock = null;
 
 grid.addEventListener('pointerdown', (e) => {
+    lastBlock = document.elementFromPoint(e.clientX, e.clientY);
     mouseDown = true;
-    mouseMove(e);
+    mouseMove(lastBlock);
 })
 
 grid.addEventListener('pointermove', (e) => {
     if (mouseDown) {
-        mouseMove(e);
+        let currentBlock = document.elementFromPoint(e.clientX, e.clientY);
+        if (currentBlock !== lastBlock) {
+            lastBlock = currentBlock;;
+            mouseMove(currentBlock);
+        }
     }
 });
 
@@ -61,8 +67,7 @@ document.addEventListener('pointerup', () => {
     mouseDown = false;
 })
 
-function mouseMove(e) {
-    let block = document.elementFromPoint(e.clientX, e.clientY);
+function mouseMove(block) {
 
     if (block && block.classList.contains('col')) {
         if (color_btn.classList.contains("on-click")) {
