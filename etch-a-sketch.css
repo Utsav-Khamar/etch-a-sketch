@@ -11,7 +11,6 @@
 }
 
 body {
-    margin: 0;
     background-color: #fffaf2;
     height: 100svh;
 
@@ -22,7 +21,6 @@ body {
 
 .heading {
     width: 80%;
-    /* max-width: 568px; */
     max-width: max(568px, 33svw);
     margin-inline: auto;
     display: flex;
@@ -62,9 +60,7 @@ body {
 }
 
 .sub-heading {
-    /* width: 80%; */
     width: 100%;
-    /* max-width: 568px; */
     max-width: max(568px, 33svw);
     margin-inline: auto;
     container-type: inline-size;
@@ -72,7 +68,6 @@ body {
 
 .sub-heading p {
     text-align: center;
-    /* margin-top: 1%; */
 
     font-family: "Fredoka", sans-serif;
     font-optical-sizing: auto;
@@ -86,7 +81,6 @@ body {
 .display {
     flex: 1;
     min-height: 0%;
-    /* max-width: 1300px; */
     max-width: max(1300px, 76svw);
     width: 100%;
 
@@ -137,9 +131,6 @@ body {
 
 .current-color {
     flex: 2.5;
-    display: flex;
-    flex-direction: column;
-
     container-type: size;
 }
 
@@ -170,8 +161,6 @@ body {
 
 .range-slider {
     flex: 2.5;
-    display: flex;
-    flex-direction: column;
 }
 
 .range {
@@ -186,20 +175,9 @@ body {
 }
 
 .range-display {
-    /* width: 60%; */
     padding: 1svh 3svh;
     border-radius: 2svh;
     border: 1px solid #9266da49;
-}
-
-.mode {
-    display: flex;
-    flex-direction: column;
-}
-
-.mode>div {
-    flex: 1;
-    background-color: white;
 }
 
 button {
@@ -232,9 +210,6 @@ button:hover {
 
 .actions {
     width: 100%;
-
-    display: flex;
-    /* flex-direction: row; */
 }
 
 .actions>* {
@@ -265,7 +240,6 @@ button:hover {
 
     border: 1px solid #cccccc !important;
     background-color: white;
-    /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
 
     cursor: pointer;
     touch-action: none;
@@ -306,8 +280,6 @@ button:hover {
         flex-direction: row;
         flex-wrap: wrap;
 
-        font-size: small;
-
         padding: 1svh;
         gap: 1svh;
     }
@@ -320,7 +292,6 @@ button:hover {
     .current-color,
     .range-slider {
         flex: 2;
-        display: flex;
     }
 
     .range {
@@ -375,18 +346,14 @@ input[type="range"]::-moz-range-track {
 input[type="range"]::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
-    height: 20px;
-    width: 20px;
+    height: 1.85svh;
+    width: 1.85svh;
     border-radius: 50%;
     background: #9266da;
     border: none;
     /* Center thumb vertically on the track */
-    margin-top: -6px;
-    /* (track height / 2) - (thumb height / 2) */
-
-    height: 1.85svh;
-    width: 1.85svh;
     margin-top: -0.555svh;
+    /* (track height / 2) - (thumb height / 2) */
 }
 
 /* Firefox */
