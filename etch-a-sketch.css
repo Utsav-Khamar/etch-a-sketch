@@ -358,16 +358,16 @@ input[type="range"] {
 /* 2. Style the Track (the bar) */
 /* Chrome, Safari, Edge, Opera */
 input[type="range"]::-webkit-slider-runnable-track {
-    height: 8px;
     background: white;
-    border-radius: 4px;
+    height: 0.74svh;
+    border-radius: 0.37svh;
 }
 
 /* Firefox */
 input[type="range"]::-moz-range-track {
-    height: 8px;
     background: white;
-    border-radius: 4px;
+    height: 0.74svh;
+    border-radius: 0.37svh;
 }
 
 /* 3. Style the Thumb (the draggable handle) */
@@ -383,12 +383,16 @@ input[type="range"]::-webkit-slider-thumb {
     /* Center thumb vertically on the track */
     margin-top: -6px;
     /* (track height / 2) - (thumb height / 2) */
+
+    height: 1.85svh;
+    width: 1.85svh;
+    margin-top: -0.555svh;
 }
 
 /* Firefox */
 input[type="range"]::-moz-range-thumb {
-    height: 20px;
-    width: 20px;
+    height: 1.85svh;
+    width: 1.85svh;
     border-radius: 50%;
     background: #9266da;
     border: none;
