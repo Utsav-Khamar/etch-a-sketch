@@ -352,6 +352,8 @@ footer a {
 
         padding: 1svh;
         gap: 1svh;
+
+        text-align: center;
     }
 
     .option-panel>* {
