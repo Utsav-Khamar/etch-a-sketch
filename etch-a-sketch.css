@@ -325,6 +325,7 @@ footer {
 }
 
 footer>p {
+    text-align: center;
     font-family: "Fredoka", sans-serif;
     font-weight: 200;
     font-size: 2svh;
@@ -359,6 +360,7 @@ footer a {
     .option-panel>* {
         padding: 1svh;
         gap: 1svh;
+        font-size: 3.2svw;
     }
 
     .current-color,
