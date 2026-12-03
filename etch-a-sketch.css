@@ -74,7 +74,7 @@ body {
     font-weight: 400;
     font-style: normal;
     font-variation-settings:
-        "wdth" 100;
+        "width" 100;
     font-size: 4cqw;
 }
 
@@ -133,7 +133,6 @@ body {
     flex: 2.5;
     container-type: size;
 }
-
 
 #color-select {
     align-self: center;
@@ -265,58 +264,6 @@ button:hover {
     border-right: none !important;
 }
 
-@media (max-width: 1100px) {
-    .display {
-        flex-direction: column;
-        gap: 2svh;
-        padding: 2svh;
-    }
-
-    .option-panel {
-        max-width: none;
-        width: min(100cqw, (100cqh - 2svh) * 0.75);
-        height: calc(min(100cqw, (100cqh - 2svh) * 0.75) / 3);
-
-        flex-direction: row;
-        flex-wrap: wrap;
-
-        padding: 1svh;
-        gap: 1svh;
-    }
-
-    .option-panel>* {
-        padding: 1svh;
-        gap: 1svh;
-    }
-
-    .current-color,
-    .range-slider {
-        flex: 2;
-    }
-
-    .range {
-        width: 100%;
-    }
-
-    input {
-        width: 100%;
-        height: 100%;
-        border-radius: 0%;
-    }
-
-    .mode {
-        flex: 3;
-    }
-
-    .grid {
-        width: min((100cqw - 4svh), ((100cqh - 2svh) * 0.75) - 4svh);
-    }
-
-    .actions {
-        flex-direction: row;
-    }
-}
-
 /* 1. Reset base input styles */
 input[type="range"] {
     -webkit-appearance: none;
@@ -386,4 +333,56 @@ footer>p {
 
 footer a {
     text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+    .display {
+        flex-direction: column;
+        gap: 2svh;
+        padding: 2svh;
+    }
+
+    .option-panel {
+        max-width: none;
+        width: min(100cqw, (100cqh - 2svh) * 0.75);
+        height: calc(min(100cqw, (100cqh - 2svh) * 0.75) / 3);
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        padding: 1svh;
+        gap: 1svh;
+    }
+
+    .option-panel>* {
+        padding: 1svh;
+        gap: 1svh;
+    }
+
+    .current-color,
+    .range-slider {
+        flex: 2;
+    }
+
+    .range {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+        height: 100%;
+        border-radius: 0%;
+    }
+
+    .mode {
+        flex: 3;
+    }
+
+    .grid {
+        width: min((100cqw - 4svh), ((100cqh - 2svh) * 0.75) - 4svh);
+    }
+
+    .actions {
+        flex-direction: row;
+    }
 }
