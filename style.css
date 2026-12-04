@@ -1,9 +1,15 @@
+/*=============================================
+    1.GLOBAL STYLES
+=============================================*/
 body {
     margin: 0;
     background-color: #fffaf2;
     padding-bottom: 8svh;
 }
 
+/*=============================================
+    2.LOGO SECTION
+=============================================*/
 .logo-section {
     width: 80%;
     max-width: max(768px, 44.62svw);
@@ -11,28 +17,43 @@ body {
     margin-top: 3svh;
 }
 
+.logo {
+    display: block;
+    width: 10%;
+    height: auto;
+    margin-inline: auto;
+}
+
+/*=============================================
+    3.MAIN HEADING
+=============================================*/
 .heading {
     width: 80%;
     max-width: max(568px, 33svw);
     margin-inline: auto;
+
     display: flex;
     align-items: flex-end;
     gap: 5%;
 }
 
+/* Decorative stars */
 .side-image {
     width: 8%;
     height: auto;
     object-fit: cover;
-
+    align-self: center
 }
 
+/* Heading text container */
 .text {
     flex: 1;
     min-width: 0;
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
     container-type: inline-size;
 }
 
@@ -44,25 +65,16 @@ body {
 
 }
 
+/* Decorative underline */
 .stroke {
     display: block;
     width: 70%;
     height: auto;
 }
 
-.logo {
-    display: block;
-    width: 10%;
-    height: auto;
-    margin-inline: auto;
-}
-
-.left,
-.right {
-    align-self: center
-}
-
-
+/*=============================================
+    4.SUB HEADING
+=============================================*/
 .sub-heading {
     width: 70%;
     max-width: max(768px, 44.62svw);
@@ -84,6 +96,9 @@ body {
 
 }
 
+/*=============================================
+    5.PROJECT SECTION HEADING
+=============================================*/
 .project-heading {
     width: 80%;
     max-width: max(500px, 29.05svw);
@@ -104,6 +119,7 @@ h2 {
     font-size: 7cqw;
 }
 
+/* Decorative rays */
 .project-heading>img {
     width: 6%;
     height: auto;
@@ -111,6 +127,9 @@ h2 {
 
 }
 
+/*=============================================
+    6.PROJECT TILES LAYOUT
+=============================================*/
 .project-tiles {
     display: flex;
     justify-content: center;
@@ -124,41 +143,69 @@ h2 {
     container-type: inline-size;
 }
 
+/*=============================================
+    7.INDIVIDUAL PROJECT TILE
+=============================================*/
 .tile {
+    /* Responsive sizing */
     flex: 1 1 max(400px, calc((100cqw - calc(2 * max(2svh, 2svw))) / 3 - 24px));
     max-width: max(400px, calc((100cqw - calc(2 * max(2svh, 2svw))) / 3 - 24px));
+    min-width: 0;
     width: 100%;
     height: auto;
     aspect-ratio: 4/3;
+
+    container-type: inline-size;
+
+    /* Appearance */
     background-color: white;
     border-radius: 20px;
     padding: 12px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 
+    /* Link styling */
     text-decoration: none;
     color: inherit;
 
-    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-    min-width: 0;
-
-    container-type: inline-size;
+    /* Animation */
+    transition: transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
+/*=============================================
+    8.TILE DRAWING
+=============================================*/
 .drawing {
     width: 100%;
     height: 65%;
+
     background-color: #e8defc;
     border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
+.drawing>img {
+    height: 80%;
+    width: auto;
+}
+
+/*=============================================
+    9.TITLE CONTENT AND TYPOGRAPHY
+=============================================*/
 .content {
     padding: max(12px, 3cqw);
     margin-top: 2%;
+
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
     gap: 10%;
 }
 
+/* Project title */
 .tile h3 {
     font-family: "Nunito", sans-serif;
     font-weight: 900;
@@ -166,18 +213,20 @@ h2 {
     margin: 0%;
 }
 
+/* Project Description*/
 .tile p {
     align-self: flex-start;
     font-family: "Fredoka", sans-serif;
-    /* font-optical-sizing: auto;
+    font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
     font-variation-settings:
         "wdth" 100;
-    font-size: 150%; */
+    font-size: 150%;
     font-size: max(1em, 4cqw);
     margin: 0%;
-    /* height: 37px; */
+
+    /* Limit description to two lines */
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
@@ -186,6 +235,9 @@ h2 {
     text-overflow: ellipsis;
 }
 
+/* ========================================
+   10. TILE ARROW BUTTON
+======================================== */
 .button {
     width: 18%;
     border-radius: 50%;
@@ -207,30 +259,17 @@ h2 {
     height: auto;
 }
 
-.drawing {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.drawing>img {
-    height: 80%;
-    width: auto;
-    /* display: none; */
-}
-
-
-.tile {
-    transition: transform 0.2s ease,
-        box-shadow 0.2s ease;
-}
-
+/* ========================================
+   11. TILE HOVER EFFECT
+======================================== */
 .tile:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-
+/* ========================================
+   12. FOOTER
+======================================== */
 footer {
     position: fixed;
     bottom: 0;
@@ -246,6 +285,7 @@ footer {
     align-items: center;
 }
 
+/* Footer text */
 footer>p {
     text-align: center;
     font-family: "Fredoka", sans-serif;
@@ -254,11 +294,13 @@ footer>p {
     margin: 0%;
 }
 
+/* Footer icons */
 footer>p>img {
     height: 2svh;
     width: auto;
 }
 
+/* Source code and credits */
 .credits {
     display: flex;
     justify-content: center;
