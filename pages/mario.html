@@ -9,20 +9,36 @@
     <script src="./../scripts/main.js" defer></script>
 
     <link rel="stylesheet" href="./../styles/mario.css">
-    <title>Mario</title>
+    <title>Mario Pixel Painting | Etch A Sketch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <div class="heading no-select">
-        <h1>Etch A Sketch</h1>
+    <header class="heading no-select">
+        <img class="side-image left" src="./../assets/decorations/star1.png" alt="">
+
+        <div class="text">
+            <h1>Etch A Sketch</h1>
+            <img class="stroke" src="./../assets/decorations/Lavender-Brushstroke-Underline.png" alt="">
+        </div>
+
+        <img class="side-image right" src="./../assets/decorations/star2.png" alt="">
+    </header>
+
+    <div class="sub-heading no-select">
+        <p>Select color and Fill numbered pixels to reveal Mario.</p>
     </div>
 
     <div class="display">
-
-        <div class="grid no-select">
-
+        <div class="grid-cover">
+            <div class="grid no-select"></div>
         </div>
-
     </div>
 
     <div class="color-palette no-select">
