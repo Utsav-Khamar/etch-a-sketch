@@ -139,6 +139,8 @@ h2 {
 
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     min-width: 0;
+
+    container-type: inline-size;
 }
 
 .drawing {
@@ -149,10 +151,10 @@ h2 {
 }
 
 .content {
-    padding: 12px;
+    padding: max(12px, 3cqw);
     margin-top: 2%;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 10%;
 }
@@ -160,11 +162,12 @@ h2 {
 .tile h3 {
     font-family: "Nunito", sans-serif;
     font-weight: 900;
-
+    font-size: max(1.17em, 4.68cqw);
     margin: 0%;
 }
 
 .tile p {
+    align-self: flex-start;
     font-family: "Fredoka", sans-serif;
     /* font-optical-sizing: auto;
     font-weight: 400;
@@ -172,9 +175,9 @@ h2 {
     font-variation-settings:
         "wdth" 100;
     font-size: 150%; */
-
+    font-size: max(1em, 4cqw);
     margin: 0%;
-    height: 37px;
+    /* height: 37px; */
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
