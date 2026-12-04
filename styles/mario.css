@@ -174,6 +174,7 @@ body {
 .color-palette {
     display: flex;
     align-items: center;
+    justify-content: safe center;
     gap: 2svh;
     padding: 1svh 2svh;
 
