@@ -145,24 +145,64 @@ body {
     border-right: none !important;
 }
 
-.color-palette {
-    padding: 2svw;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 2svw;
+.palette-cover {
+    width: 90%;
+    max-width: max(768px, 44.62svw);
+    margin: 2svh auto;
+    padding: 0.5svh 0 2svh 0;
+    flex-shrink: 0;
+    overflow: hidden;
 
-    background-color: blanchedalmond;
+    background-color: #e8defc;
+    border-radius: 20px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.color-palette {
+    display: flex;
+    align-items: center;
+    gap: 2svh;
+    padding: 1svh 2svh;
+
+    overflow-x: auto;
+    overflow-y: hidden;
 }
 
 .color {
     height: 8svh;
-    width: 8svh;
+    min-width: 8svh;
     border: none;
     border-radius: 50%;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     cursor: pointer;
+}
+
+.scroll-hint {
+    margin: 0;
+    text-align: center;
+    color: #9971d9;
+    font-family: "Fredoka", sans-serif;
+    font-size: 1.5svh;
+}
+
+.color-palette::-webkit-scrollbar {
+    height: 1svh;
+}
+
+.color-palette::-webkit-scrollbar-track {
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.color-palette::-webkit-scrollbar-thumb {
+    background-color: #9971d9;
+    border-radius: 1svh;
+}
+
+.color-palette::-webkit-scrollbar-thumb:hover {
+    background-color: #8055c4;
 }
 
 .no-select {
