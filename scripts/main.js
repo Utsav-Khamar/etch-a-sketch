@@ -8,7 +8,7 @@ function updateGrid(event = null) {
                 let block = document.querySelector(`#ROW${row}COL${col}`);
                 if (MAP[row][col] == event.target.id) {
                     if (!(block.classList.contains('is-colored'))) {
-                        block.textContent = event.target.id;
+                        block.textContent = `•`; //it is a dot symbol U+2022
                     }
                     else {
                         block.textContent = '';
@@ -30,7 +30,7 @@ function createGrid() {
             let block = document.createElement('div');
             block.classList.add('col');
             block.id = `ROW${row}COL${col}`;
-            block.textContent = `${MAP[row][col]}`;
+            block.textContent = `•`;
 
             rows.appendChild(block)
         }
@@ -93,7 +93,7 @@ function mouseMove(e) {
     if (
         block &&
         block.classList.contains('col') &&
-        block.textContent === selectedColorID &&
+        block.textContent === `•` &&
         selectedColorID !== null
     ) {
 
