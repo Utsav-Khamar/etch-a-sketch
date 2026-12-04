@@ -262,5 +262,5 @@ footer a {
 /* Outline the selected button */
 .color.selected {
     outline: 3px solid #9971d9;
-    outline-offset: 3px;
+    outline-offset: 0.3svh;
 }
