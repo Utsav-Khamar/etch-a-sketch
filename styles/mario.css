@@ -1,3 +1,6 @@
+/* ==========================================
+    1.GLOBAL STYLES
+========================================== */
 * {
     box-sizing: border-box;
 }
@@ -12,6 +15,9 @@ body {
     background-color: #fffaf2;
 }
 
+/* ==========================================
+    2.MAIN HEADING
+========================================== */
 .heading {
     width: 80%;
     max-width: max(568px, 33svw);
@@ -53,7 +59,9 @@ body {
     height: auto;
 }
 
-
+/* ==========================================
+    3.SUBHEADING
+========================================== */
 .sub-heading {
     width: 80%;
     max-width: max(568px, 33svw);
@@ -68,11 +76,9 @@ body {
     margin: 1% 0;
 }
 
-
-
-
-
-
+/* ==========================================
+    4.DRAWING AREA
+========================================== */
 .display {
     flex: 1;
     min-height: 0;
@@ -108,6 +114,9 @@ body {
     touch-action: none;
 }
 
+/* ==========================================
+    5.GRID ROWS AND CELLS
+========================================== */
 .row {
     flex: 1;
     display: flex;
@@ -137,6 +146,7 @@ body {
 
 }
 
+/* Remove overlapping borders along the grid edges */
 .row:last-child .col {
     border-bottom: none !important;
 }
@@ -145,6 +155,9 @@ body {
     border-right: none !important;
 }
 
+/* ==========================================
+    6.COLOR PALETTE
+========================================== */
 .palette-cover {
     width: 90%;
     max-width: max(768px, 44.62svw);
@@ -185,6 +198,10 @@ body {
     font-size: 1.5svh;
 }
 
+/* ==========================================
+    7.PALETTE SCROLLBAR
+========================================== */
+
 .color-palette::-webkit-scrollbar {
     height: 1svh;
 }
@@ -205,12 +222,10 @@ body {
     background-color: #8055c4;
 }
 
-.no-select {
-    -webkit-touch-callout: none;
-    -webkit-user-select: none;
-    user-select: none;
-}
 
+/* ==========================================
+    8.FOOTER
+========================================== */
 footer {
     width: 100%;
     height: 4svh;
@@ -231,4 +246,13 @@ footer>p {
 
 footer a {
     text-decoration: none;
+}
+
+/* ==========================================
+    9.UTILITY CLASSES
+========================================== */
+.no-select {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
