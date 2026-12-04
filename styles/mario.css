@@ -251,8 +251,16 @@ footer a {
 /* ==========================================
     9.UTILITY CLASSES
 ========================================== */
+
+/* Prevent accidental selection */
 .no-select {
     -webkit-touch-callout: none;
     -webkit-user-select: none;
     user-select: none;
+}
+
+/* Outline the selected button */
+.color.selected {
+    outline: 3px solid #9971d9;
+    outline-offset: 3px;
 }

@@ -57,7 +57,16 @@ let mouseDown = false;
 let buttons = document.querySelectorAll('.color');
 for (let button of buttons) {
     button.addEventListener('click', (e) => {
+
+        //Remove class from previously selected button if any
+        document.getElementById(selectedColorID)?.classList.remove('selected');
+
+        //Select the id of clicked button
         selectedColorID = e.target.id;
+
+        //Add class to selected button
+        document.getElementById(selectedColorID).classList.add('selected');
+
         updateGrid(e);
     })
 }
