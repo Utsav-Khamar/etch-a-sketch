@@ -26,14 +26,16 @@ This project was built for educational purposes with the help of the following r
 
 All listed icons were sourced from [Flaticon](https://www.flaticon.com/).
 
-- [GitHub icons created by Pixel perfect – Flaticon](https://www.flaticon.com/free-icons/github)
-- [External link icons created by Bharat Icons – Flaticon](https://www.flaticon.com/free-icons/external-link)
-- [Pencil icons created by Aficons studio – Flaticon](https://www.flaticon.com/free-icons/pencil)
-- [Color wheel icons created by Color creator – Flaticon](https://www.flaticon.com/free-icons/color-wheel)
-- [LGBT icons created by Magnific – Flaticon](https://www.flaticon.com/free-icons/lgbt)
-- [Save icons created by Bharat Icons – Flaticon](https://www.flaticon.com/free-icons/save)
-- [Next icons created by Ilham Fitrotul Hayat – Flaticon](https://www.flaticon.com/free-icons/next)
-- [Delete icons created by bqlqn – Flaticon](https://www.flaticon.com/free-icons/delete)
+| Icon | Creator | Source |
+|---|---|---|
+| GitHub | Pixel perfect | [Flaticon](https://www.flaticon.com/free-icons/github) |
+| External Link | Bharat Icons | [Flaticon](https://www.flaticon.com/free-icons/external-link) |
+| Pencil | Aficons studio | [Flaticon](https://www.flaticon.com/free-icons/pencil) |
+| Color Palette | Color creator | [Flaticon](https://www.flaticon.com/free-icons/color-wheel) |
+| Rainbow | Magnific | [Flaticon](https://www.flaticon.com/free-icons/lgbt) |
+| Save | Bharat Icons | [Flaticon](https://www.flaticon.com/free-icons/save) |
+| Arrow | Ilham Fitrotul Hayat | [Flaticon](https://www.flaticon.com/free-icons/next) |
+| Delete | bqlqn | [Flaticon](https://www.flaticon.com/free-icons/delete) |
 
 ## Decorative Assets
 
